@@ -1,0 +1,9 @@
+{
+  "id": "pandas-graph",
+  "name": "Pandas Graph",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "Colours each graph link with its note's colour group, so the Pandas Vault graph shows rainbow threads.",
+  "author": "Pandas",
+  "isDesktopOnly": false
+}

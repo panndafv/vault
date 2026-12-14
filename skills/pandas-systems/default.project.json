@@ -1,0 +1,17 @@
+{
+  "name": "PandasSystems",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "Pandas": { "$path": "src/Shared" },
+      "PandasConfig": { "$path": "src/Config/PandasConfig.luau" }
+    },
+    "ServerScriptService": {
+      "Pandas": { "$path": "src/Server" },
+      "Main": { "$path": "examples/Main.server.luau" }
+    },
+    "ServerStorage": {
+      "PandasSecrets": { "$path": "src/Config/PandasSecrets.luau" }
+    }
+  }
+}

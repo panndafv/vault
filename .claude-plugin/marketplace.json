@@ -1,0 +1,12 @@
+{
+  "name": "pandas",
+  "owner": { "name": "Pandas" },
+  "metadata": { "description": "Pandas Vault: a full Roblox game studio for Claude Code." },
+  "plugins": [
+    {
+      "name": "pandas",
+      "source": "./",
+      "description": "Full Roblox game studio for Claude Code: knowledge, references, systems, agents and hooks."
+    }
+  ]
+}
